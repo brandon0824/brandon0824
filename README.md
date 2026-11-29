@@ -20,40 +20,38 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    1 hr 6 mins         ████████████████████░░░░░   78.24 % 
-Markdown                 18 mins             █████░░░░░░░░░░░░░░░░░░░░   21.76 % 
+Other                    1 hr 1 min          █████████████████████████   100.00 % 
 
 🔥 Editors: 
-VS Code                  41 mins             ████████████░░░░░░░░░░░░░   48.45 % 
-Zed                      34 mins             ██████████░░░░░░░░░░░░░░░   40.08 % 
-Antigravity Desktop      9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.47 % 
+Zed                      40 mins             ████████████████░░░░░░░░░   64.89 % 
+VS Code                  21 mins             █████████░░░░░░░░░░░░░░░░   35.11 % 
 
 💻 Operating System: 
-Mac                      1 hr 25 mins        █████████████████████████   100.00 % 
+Mac                      1 hr 1 min          █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 16 mins (89.71%)
+⏱ AI Coding Time: 1 hr 1 min (100.0%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 49,240 Input Tokens, 9,734 Output Tokens
+🔤 26,755 Input Tokens, 2,965 Output Tokens
 
-💵 $0.22 Estimated AI Cost This Week
+💵 $0.06 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 20 AI Prompts
+🧠 5 AI Sessions, 19 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 69 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
+📝 Concise Prompter — average 48 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 28/11/2026 22:22:29 UTC
+ Last Updated on 29/11/2026 22:28:24 UTC
 <!--END_SECTION:waka-->
