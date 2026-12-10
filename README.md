@@ -20,36 +20,37 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    3 mins              █████████████████████████   100.00 % 
+Other                    58 mins             █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Zed                      1 min               ████████████████░░░░░░░░░   63.89 % 
-Antigravity Desktop      1 min               █████████░░░░░░░░░░░░░░░░   36.11 % 
+Antigravity Desktop      58 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      3 mins              █████████████████████████   100.00 % 
+Mac                      58 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 mins (100.0%)
+⏱ AI Coding Time: 58 mins (100.0%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 0 Input Tokens, 0 Output Tokens
+🔤 47,930 Input Tokens, 2,304 Output Tokens
 
-💵 $0.00 Estimated AI Cost This Week
+💵 $0.09 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 3 AI Prompts
+🧠 6 AI Sessions, 33 AI Prompts
+
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 112 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
+📝 Concise Prompter — average 81 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 09/12/2026 01:39:19 UTC
+ Last Updated on 10/12/2026 06:05:17 UTC
 <!--END_SECTION:waka-->
