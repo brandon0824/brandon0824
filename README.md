@@ -20,13 +20,17 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+TypeScript               1 hr 19 mins        ██████████░░░░░░░░░░░░░░░   40.47 % 
+JavaScript               28 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.34 % 
+JSON                     27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.84 % 
+EJS                      22 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.29 % 
+Markdown                 16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.19 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Antigravity              3 hrs 15 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Mac                      3 hrs 15 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -36,5 +40,5 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 26/12/2026 12:47:25 UTC
+ Last Updated on 26/12/2026 19:56:13 UTC
 <!--END_SECTION:waka-->
